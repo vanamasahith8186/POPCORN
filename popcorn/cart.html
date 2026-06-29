@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Your Cart | POPCORN</title>
+  <link rel="stylesheet" href="styles.css" >
+</head>
+<body>
+  <div class="background-video">
+    <video autoplay loop muted>
+      <source src="WhatsApp Video 2025-04-22 at 11.12.09 AM.mp4" type="video/mp4">
+    </video>
+  </div>
+  <h2>🛒 Your Cart</h2>
+  <div id="cart-items"></div>
+  <h3 id="total-price">Total: ₹0</h3>
+  <button onclick="payNow()">Pay Now</button>
+
+  <script src="cart.js"></script>
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+  <script src="payment.js"></script>
+</body>
+</html>
